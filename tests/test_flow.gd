@@ -156,6 +156,10 @@ func test_full_screen_flow_and_state_machine() -> void:
 	ok(await _on("album"), "the album")
 	ok((tree.root.find_children("FlowerCount", "Label", true, false)[0] as Label).text.begins_with("1 of 10"), "one of ten flowers")
 
+	# ---- regression (found by the soak): the board with nothing to feed goes back to the garden by itself
+	App.go("board", {})
+	ok(await _on("garden"), "the bubble board with no plant to feed returns to the garden")
+
 	# ---- settings ask a grown-up first
 	App.go("home", {})
 	ok(await _on("home"), "home")

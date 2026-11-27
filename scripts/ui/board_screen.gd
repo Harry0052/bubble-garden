@@ -73,7 +73,9 @@ class Head extends Control:
 func _enter() -> void:
 	book = Progress.book(Save.data)
 	if book.active().is_empty():
-		App.go.call_deferred("garden", {})
+		# nothing to feed (the plant has just bloomed, say): back to the garden as soon as the screen
+		# has settled - a request made during the transition into this screen would be ignored
+		_redirect = true
 		_leaving = true
 		return
 	bd = book.board_for_active()
@@ -285,7 +287,15 @@ func _notification(what: int) -> void:
 
 # ---- every frame -------------------------------------------------------------------------------------------
 
+var _redirect: bool = false
+
+
 func _process(delta: float) -> void:
+	if _redirect:
+		if not App.transitioning:
+			_redirect = false
+			App.go("garden", {})
+		return
 	if bd == null:
 		return
 	_t += delta
