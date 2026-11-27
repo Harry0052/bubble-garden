@@ -1,0 +1,29 @@
+{
+	"_comment": "Bubble Garden content. Every colour also has its own shape (heart, drop, star, sun, leaf), drawn on every bubble and every drop, so colour is never the only clue. A flower grows one petal each time one of its petal meters fills with drops of that petal's colour (each meter needs 'need' drops). Gardens open in order: when every plot in one has bloomed, the next opens. 'colors' are the bubble colours on the board while feeding a flower in that garden.",
+	"colors": [
+		{"id": "pink", "name": "Pink", "shape": "heart", "fill": "F7C9DE", "mark": "B04A7A"},
+		{"id": "aqua", "name": "Aqua", "shape": "drop", "fill": "B6E6F0", "mark": "2F7F95"},
+		{"id": "lavender", "name": "Lavender", "shape": "star", "fill": "D8C5F2", "mark": "6B4FA3"},
+		{"id": "sun", "name": "Sun", "shape": "sun", "fill": "F7E3A1", "mark": "9A7414"},
+		{"id": "leaf", "name": "Leaf", "shape": "leaf", "fill": "BFE3B4", "mark": "3E7A43"}
+	],
+	"flowers": [
+		{"id": "tulip", "name": "Pink Tulip", "garden": 1, "petals": ["pink", "pink", "pink", "pink"], "style": "tulip"},
+		{"id": "bluebell", "name": "Bluebell", "garden": 1, "petals": ["aqua", "aqua", "aqua", "aqua"], "style": "bell"},
+		{"id": "lilac", "name": "Lilac Star", "garden": 1, "petals": ["lavender", "lavender", "lavender", "lavender", "lavender"], "style": "star"},
+		{"id": "candy", "name": "Candy Daisy", "garden": 1, "petals": ["pink", "aqua", "lavender", "pink", "aqua", "lavender"], "style": "daisy"},
+		{"id": "sunny", "name": "Sunny Cup", "garden": 2, "petals": ["sun", "sun", "sun", "sun", "sun"], "style": "cup"},
+		{"id": "lemon", "name": "Lemon Swirl", "garden": 2, "petals": ["sun", "pink", "sun", "pink", "sun", "pink"], "style": "daisy"},
+		{"id": "moonbell", "name": "Moon Bell", "garden": 2, "petals": ["aqua", "lavender", "sun", "aqua", "lavender"], "style": "bell"},
+		{"id": "fern", "name": "Fern Flower", "garden": 3, "petals": ["leaf", "leaf", "leaf", "leaf", "leaf"], "style": "star"},
+		{"id": "rainbow", "name": "Rainbow Rose", "garden": 3, "petals": ["pink", "aqua", "lavender", "sun", "leaf"], "style": "rose"},
+		{"id": "cloud", "name": "Cloud Puff", "garden": 3, "petals": ["aqua", "leaf", "aqua", "leaf", "aqua", "leaf"], "style": "puff"}
+	],
+	"gardens": [
+		{"id": 1, "name": "Meadow Patch", "plots": 4, "colors": ["pink", "aqua", "lavender"], "sky": "E6F5F8", "ground": "9ACA8D", "path": "E9DDC4"},
+		{"id": 2, "name": "Pond Corner", "plots": 4, "colors": ["pink", "aqua", "lavender", "sun"], "sky": "EDF1FB", "ground": "8FC3A0", "path": "B6E6F0"},
+		{"id": 3, "name": "Moon Terrace", "plots": 4, "colors": ["pink", "aqua", "lavender", "sun", "leaf"], "sky": "EFE9F8", "ground": "A7C79A", "path": "E3DAF2"}
+	],
+	"board": {"cols": 6, "rows": 8, "min_cluster": 3},
+	"tuning": {"need": 6, "daily_target": 30, "hint_after": 8.0}
+}

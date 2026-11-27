@@ -1,0 +1,15 @@
+Bubble Garden content report: 10 flowers, 3 gardens, 5 colours (each with its own shape).
+
+  Pink Tulip    garden 1  4 petals x 6 drops  bloomed after  11 taps (0 free reshuffles)  OK
+  Bluebell      garden 1  4 petals x 6 drops  bloomed after  12 taps (0 free reshuffles)  OK
+  Lilac Star    garden 1  5 petals x 6 drops  bloomed after   7 taps (0 free reshuffles)  OK
+  Candy Daisy   garden 1  6 petals x 6 drops  bloomed after   3 taps (0 free reshuffles)  OK
+  Sunny Cup     garden 2  5 petals x 6 drops  bloomed after  20 taps (0 free reshuffles)  OK
+  Lemon Swirl   garden 2  6 petals x 6 drops  bloomed after  15 taps (0 free reshuffles)  OK
+  Moon Bell     garden 2  5 petals x 6 drops  bloomed after  13 taps (0 free reshuffles)  OK
+  Fern Flower   garden 3  5 petals x 6 drops  bloomed after  35 taps (0 free reshuffles)  OK
+  Rainbow Rose  garden 3  5 petals x 6 drops  bloomed after  10 taps (0 free reshuffles)  OK
+  Cloud Puff    garden 3  6 petals x 6 drops  bloomed after  24 taps (0 free reshuffles)  OK
+
+Longest: 35 taps to a bloom.
+RESULT: every flower can bloom on its own garden's board, every colour has its own shape, and the board never runs out of moves
